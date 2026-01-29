@@ -3,39 +3,41 @@
 
 ## Prioritization of requirements
 
-OWNERS
+# Functionalities
 
-View a general dashboard with the status of sales, orders, and inventory.
+## Owners
 
-Create, edit, and delete products from the catalog.
-Manage inventory (product entries and exits).
-Configure order statuses (pending, in progress, completed).
-Receive notifications of new customer orders.
-Manage internal users (employees).
-View customer information associated with an order.
-Financial dashboard.
-Payment receipt verification.
+1. View a general dashboard with the status of sales, orders, and inventory.
+2. Create, edit, and delete products from the catalog.
+3. Manage inventory, including product entries and exits.
+4. Configure order statuses (pending, in progress, completed).
+5. Receive notifications of new customer orders.
+6. Manage internal users (employees).
+7. View customer information associated with an order.
+8. Access a financial dashboard.
+9. Verify payment receipts uploaded by customers.
 
-EMPLOYEES
+## Employees
 
-Update order status according to its progress.
-View the list of assigned orders.
-View order information.
-Receive notifications when an order is assigned.
-View product guidelines.
+1. Update order status according to its progress.
+2. View the list of assigned orders.
+3. View detailed order information.
+4. Receive notifications when an order is assigned.
+5. View product guidelines.
 
-CUSTOMERS
+## Customers
 
-View the product catalog.
-View product details (price, description, images).
-Add products to the shopping cart.
-Place orders through the platform.
-Check the status of their orders.
-Receive order confirmation.
-Contact the business through a centralized channel.
-Payment management (bank transfer + receipt upload).
+1. View the product catalog.
+2. View product details, including price, description, and images.
+3. Add products to the shopping cart.
+4. Place orders through the platform.
+5. Check the status of their orders.
+6. Receive order confirmation.
+7. Contact the business through a centralized channel.
+8. Manage payments (bank transfer + receipt upload).
 
-SYSTEM
+## System
 
-Login.
-Edit personal information.
+1. User authentication (login).
+2. Edit personal information.
+
