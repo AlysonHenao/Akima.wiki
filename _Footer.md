@@ -7,37 +7,42 @@
 
 ## Owners
 
-1. View a general dashboard with the status of sales, orders, and inventory.
-2. Create, edit, and delete products from the catalog.
-3. Manage inventory, including product entries and exits.
-4. Configure order statuses (pending, in progress, completed).
-5. Receive notifications of new customer orders.
-6. Manage internal users (employees).
-7. View customer information associated with an order.
-8. Access a financial dashboard.
-9. Verify payment receipts uploaded by customers.
+1. View a general dashboard with the status of sales, orders, and inventory. (M)
+2. Create, edit, and delete products from the catalog. (M)
+3. Manage inventory, including product entries and exits. (C)
+4. Configure order statuses (pending, in progress, completed). (S)
+5. Receive notifications of new customer orders. (M)
+6. Manage internal users (employees). (M)
+7. View customer information associated with an order. (M)
+8. Access a financial dashboard. (C)
+9. Verify payment receipts uploaded by customers. ()
 
 ## Employees
 
-1. Update order status according to its progress.
-2. View the list of assigned orders.
-3. View detailed order information.
-4. Receive notifications when an order is assigned.
-5. View product guidelines.
+10. Update order status according to its progress. (S)
+11. View the list of assigned orders. (M)
+12. View detailed order information. (M)
+13. Receive notifications when an order is assigned. (M)
+14. View product guidelines. (C)
 
 ## Customers
 
-1. View the product catalog.
-2. View product details, including price, description, and images.
-3. Add products to the shopping cart.
-4. Place orders through the platform.
-5. Check the status of their orders.
-6. Receive order confirmation.
-7. Contact the business through a centralized channel.
-8. Manage payments (bank transfer + receipt upload).
+15. View the product catalog. (M)
+16. View product details, including price, description, and images. (M)
+17. Add products to the shopping cart. (M)
+18. Place orders through the platform. (M)
+19. Check the status of their orders. (M)
+20. Receive order confirmation. ()
+21. Contact the business through a centralized channel. (C)
+22. Manage payments (bank transfer + receipt upload). ()
+23. Write reviews about products and/or services. (C)
 
 ## System
 
-1. User authentication (login).
-2. Edit personal information.
-
+24. User authentication (login). (S)
+25. Edit personal information. (C)
+26. Pop-up window for initial registration. (C)
+27. Product classification. (C)
+28. Search product. (S)
+29. Filter products. (C)
+30. Show frequently asked questions (S)
