@@ -8,14 +8,16 @@
 ## Owners
 
 1. View a general dashboard with the status of sales, orders, and inventory. (M) --
-2. Create, edit, and delete products from the catalog. (M) --
-3. Manage inventory, including product entries and exits. (C) ---
+2. Create products in the catalog. (M)
+3. Edit products in the catalog. (M)
+4. Delete products from the catalog. (M)
+3. Control inventory, including product entries and exits. (C)
 4. Configure order statuses (pending, in progress, completed). (S)
 5. Receive notifications of new customer orders. (M)
-6. Manage internal users (employees). (M) --
+6. Control internal users (employees). (M)
 7. View customer information associated with an order. (M)
 8. Access a financial dashboard. (C) 
-9. Verify payment receipts uploaded by customers. ()
+9. Verify payment receipts uploaded by customers. (M)
 
 ## Employees
 
@@ -34,7 +36,7 @@
 19. Check the status of their orders. (M)
 20. Receive order confirmation. ()
 21. Contact the business through a centralized channel. (C)
-22. Manage payments (bank transfer + receipt upload). () ---
+22. Process payments via bank transfer and receipt upload. (M)
 23. Write reviews about products and/or services. (C)
 
 ## System
