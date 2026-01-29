@@ -6,6 +6,7 @@
 OWNERS
 
 View a general dashboard with the status of sales, orders, and inventory.
+
 Create, edit, and delete products from the catalog.
 Manage inventory (product entries and exits).
 Configure order statuses (pending, in progress, completed).
