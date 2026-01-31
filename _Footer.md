@@ -34,7 +34,7 @@ Como resultado, se estableció la visión del producto y se documentaron los req
 
 13. Update order status according to its progress. (M)
 14. View the list of assigned orders. (M)
-15. View detailed information of assigned orders. (M)
+15. THE Akima System SHALL PROVIDE the employee WITH THE ABILITY TO view THE detailed information of assigned orders within 3 seconds
 16. Receive notifications when an order is assigned. (S)
 17. View product preparation guidelines. (C)
 18. Update inventory stock levels. (C)
@@ -43,9 +43,9 @@ Como resultado, se estableció la visión del producto y se documentaron los req
 
 ## Customers
 
-19. View the product catalog. (M)
-20. View detailed product information. (M)
-21. Add products to the shopping cart. (M)
+19. WHILE the user is on the home page THE Akima System SHALL display THE product catalog within 5 seconds.
+20. THE Akima System SHALL PROVIDE the user WITH THE ABLITY TO view THE detailed product information within 2 seconds.
+21. THE Akima System SHALL PROVIDE the user WITH THE ABILITY TO add A product to the shopping cart WITHIN 2 seconds.
 22. THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO place AN order IF AND ONLY IF the client add at least one product to the shopping cart, within 5 seconds.
 23. Check the status of placed orders. (S)
 24. AFTER the client places an order THE Akima system SHALL Display AN order confirmation within 3 seconds
