@@ -9,10 +9,10 @@
 
 ## Owners
 
-1. View a dashboard displaying the status of orders. (M)
-2. Create products in the product catalog. (M)
-3. Edit products in the product catalog. (M)
-4. Delete products from the product catalog. (M)
+1. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO  view A dashboard displaying the status of orders within 3 seconds. 
+2. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO create A product in the product catalog within 3 seconds.
+3. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO edit A product in the product catalog within 3 seconds. 
+4. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO delete A product from the product catalog within 3 seconds.
 5. Create inventory items. (C)
 6. Update inventory items. (C)
 7. Update order status according to processing stages. (M)
@@ -40,7 +40,7 @@
 19. View the product catalog. (M)
 20. View detailed product information. (M)
 21. Add products to the shopping cart. (M)
-22. .THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO place AN order IF AND ONLY IF the client add at least one product to the shopping cart, within 5 seconds.
+22. THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO place AN order IF AND ONLY IF the client add at least one product to the shopping cart, within 5 seconds.
 23. Check the status of placed orders. (S)
 24. AFTER the client places an order THE Akima system SHALL Display AN order confirmation within 3 seconds
 25. Contact the business through a centralized communication channel. (C)
