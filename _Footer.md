@@ -1,4 +1,10 @@
 # Weekly 1
+
+Durante esta semana, todo el equipo se enfocó en comprender el problema a resolver y definir el alcance inicial del proyecto.
+
+Se realizaron actividades de investigación sobre el dominio del negocio de Akima, identificación de los actores del sistema y levantamiento de requisitos funcionales.
+
+Como resultado, se estableció la visión del producto y se documentaron los requisitos priorizados que servirán como base para los siguientes sprints.
 ## Vision Board
 
 <img width="757" height="766" alt="image" src="https://github.com/user-attachments/assets/3374e011-692e-4c9e-9d68-078bf1089946" />
