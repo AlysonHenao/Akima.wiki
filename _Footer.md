@@ -40,18 +40,18 @@
 19. View the product catalog. (M)
 20. View detailed product information. (M)
 21. Add products to the shopping cart. (M)
-22. Place orders through the platform. (M)
+22. .THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO place AN order IF AND ONLY IF the client add at least one product to the shopping cart, within 5 seconds.
 23. Check the status of placed orders. (S)
-24. Receive order confirmation after placing an order. (M)
+24. AFTER the client places an order THE Akima system SHALL Display AN order confirmation within 3 seconds
 25. Contact the business through a centralized communication channel. (C)
-26. Upload payment receipts for placed orders. (M)
+26. AFTER the client receives an order confirmation THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO upload A payment receipt within 3 seconds
 27. Write reviews about products and/or services. (C)
 
 ---
 
 ## All Users
 
-28. Authenticate users through a login system. (M)
+28. THE Akima system SHALL PROVIDE all users WITH THE ABILITY TO log in THE platform through a login interface, within 3 seconds.
 29. Edit personal account information. (C)
 30. Display a pop-up window for initial user registration. (C)
 31. Classify products by categories. (C)
