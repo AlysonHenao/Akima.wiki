@@ -21,10 +21,10 @@ Como resultado, se estableció la visión del producto y se documentaron los req
 4. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO delete A product from the product catalog within 3 seconds.
 5. Create inventory items. (C)
 6. Update inventory items. (C)
-7. Update order status according to processing stages. (M)
+7. THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO update THE order status after a payment receipt is uploaded by the customer, allowing the owner to confirm the order, mark it as being shipped, and mark it as delivered, within 5 seconds. 
 8. Receive notifications of new customer orders. (S)
 9. Assign user permissions. (M)
-10. View customer information associated with an order. (M)
+10. IF the owner select a order,THEN THE Akima system SHALL show THE customer data linked to that specific order.
 11. Record financial transactions. (C)
 12. Verify payment receipts uploaded by customers. (M)
 
@@ -32,8 +32,8 @@ Como resultado, se estableció la visión del producto y se documentaron los req
 
 ## Employees
 
-13. Update order status according to its progress. (M)
-14. View the list of assigned orders. (M)
+13. THE Akima system SHALL PROVIDE the employee WITH THE ABILITY TO update THE order status during the order fulfillment process, allowing the employee to mark the order as received, in preparation, and completed, within 5 seconds
+14. IF an employee accesses the orders module, THEN THE Akima system SHALL display THE list of orders assigned to that employe within 3 seconds.
 15. THE Akima System SHALL PROVIDE the employee WITH THE ABILITY TO view THE detailed information of assigned orders within 3 seconds
 16. Receive notifications when an order is assigned. (S)
 17. View product preparation guidelines. (C)
