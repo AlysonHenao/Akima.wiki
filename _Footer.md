@@ -23,10 +23,10 @@ Como resultado, se estableció la visión del producto y se documentaron los req
 6. Update inventory items. (C)
 7. THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO update THE order status after a payment receipt is uploaded by the customer, allowing the owner to confirm the order, mark it as being shipped, and mark it as delivered, within 5 seconds. 
 8. Receive notifications of new customer orders. (S)
-9. Assign user permissions. (M)
+9. THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO assign permissions to system users within 3 seconds.
 10. IF the owner select a order,THEN THE Akima system SHALL show THE customer data linked to that specific order.
 11. Record financial transactions. (C)
-12. Verify payment receipts uploaded by customers. (M)
+12. AFTER a customer uploads a payment receipt THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO confirm the associated order within 5 seconds. 
 
 ---
 
