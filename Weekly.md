@@ -25,5 +25,5 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao |
 | Emily Cardona |
 | Jose Sanchez |
-| Juan Jose Osorio | I Rewrite some requirements in the requested format also  did the workshop and understood how it can be applied to the project.| the definition of some requirements was complicated. | Start Working on the first deliverable and on the requeriments i have to develop.
+| Juan Jose Osorio | I Rewrite some requirements in the requested format also  did the workshop and understood how it can be applied to the project.| The definition of some requirements was complicated. | Start Working on the first deliverable and on the requeriments i have to develop.
 | Samuel Moncada |
