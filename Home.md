@@ -2,7 +2,7 @@
 [Weekly meetings](https://github.com/AlysonHenao/Akima/wiki/Weekly)
 
 # Activities
- [1. vision board](https://github.com/AlysonHenao/Akima/wiki/Activities)
+ [1. Vision board](https://github.com/AlysonHenao/Akima/wiki/Activities)
 
 
 
