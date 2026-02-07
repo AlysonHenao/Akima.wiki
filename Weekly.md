@@ -1,9 +1,3 @@
-# Week
-[1](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-1)
-
-[2](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-2)
-
-[3](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-3)
 
 # Weekly 1
 
