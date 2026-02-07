@@ -27,4 +27,5 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | We made the necessary adjustments to the project and gained a much better understanding of how to use the tools involved. Personally, many of them were new to me and I was not familiar with how to use them, but after completing the workshop, they felt much more approachable.|
 | Jose Sanchez |
 | Juan Jose Osorio | I Rewrite some requirements in the requested format also  did the workshop and understood how it can be applied to the project.| The definition of some requirements was complicated. | Start Working on the first deliverable and on the requeriments i have to develop.
-| Samuel Moncada |
+| Samuel Moncada | Analyze the requirements in detail to find adjustments that may be necessary to improve the project, and study the use of the tools we will use throughout the project. | There were no problems, but there were a few minor questions. | We will begin working on the first deliverable and the development of the requirements.
+
