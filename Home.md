@@ -3,7 +3,7 @@
 
 #  [Activities](https://github.com/AlysonHenao/Akima/wiki/Activities)
 
-# [Deliverable 1](https://github.com/AlysonHenao/Akima/wiki/Deliverable-1)
+# [Deliverable 1 : Project definition and Software Requirements Specification](https://github.com/AlysonHenao/Akima/wiki/Deliverable-1)
 
 
 
