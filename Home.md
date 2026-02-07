@@ -1,3 +1,6 @@
+# Reports
+[Weekly meetings](https://github.com/AlysonHenao/Akima/wiki/Weekly)
+
 # Weekly 1
 
 During this week, the entire team focused on understanding the problem to be solved and defining the initial scope of the project.
