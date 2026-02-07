@@ -1,4 +1,4 @@
-
+# Table of contents 
 1. [Vision Board.](https://github.com/AlysonHenao/Akima/wiki/Activities#1-vision-board)
 
 2. [Requirements Prioritization. ](https://github.com/AlysonHenao/Akima/wiki/Activities#2-requirements-prioritization)
