@@ -3,7 +3,7 @@
 
 # Activities
  1. [Prdouct Vision board](https://github.com/AlysonHenao/Akima/wiki/Activities)
- 2. [Requieriments priorization](https://github.com/AlysonHenao/Akima/wiki/Activities)
+ 2. [Requirements Prioritization ](https://github.com/AlysonHenao/Akima/wiki/Activities)
 
 
 
