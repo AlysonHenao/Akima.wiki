@@ -16,7 +16,7 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | I developed a better understanding of the product structure and how its different aspects would be handled, as well as their prioritization to build a strong minimum viable product. I also worked on organizing the functional requirements, focusing on structuring them correctly according to the requested format.| There were no major problems, and the entire team discussed improvements to the requirements developed by each member. | Download the tools planned for the development of the project and adjust any corrections made to what we have so far. 
 | Jose Sanchez |
 | Juan Jose Osorio | Have a deeper understading of the product we are going to make. | I Didn't have any major problems. | Rewrite some requirements in the requested format, set up the tools for the development process.
-| Samuel Moncada |
+| Samuel Moncada | I tried to analyze and understand the problem, based on which we were able to define a possible initial solution. With this, we prioritized the requirements and made the specification among the whole team. | There were no problems. | Download the tools we will use in the development of the project and analyze and understand possible errors in the requirements.
 
 ---
 
