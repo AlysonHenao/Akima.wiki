@@ -24,7 +24,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao |
-| Emily Cardona |
+| Emily Cardona | We made the necessary adjustments to the project and gained a much better understanding of how to use the tools involved. Personally, many of them were new to me and I was not familiar with how to use them, but after completing the workshop, they felt much more approachable.|
 | Jose Sanchez |
 | Juan Jose Osorio | I Rewrite some requirements in the requested format also  did the workshop and understood how it can be applied to the project.| The definition of some requirements was complicated. | Start Working on the first deliverable and on the requeriments i have to develop.
 | Samuel Moncada |
