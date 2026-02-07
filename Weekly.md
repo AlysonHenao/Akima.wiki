@@ -1,5 +1,5 @@
 
-# Weekly 1
+# Weekly 1 (24 - 01 - 2026)
 
 During this week, the entire team focused on understanding the problem to be solved and defining the initial scope of the project.
 
@@ -9,7 +9,7 @@ As a result, the product vision was established and the prioritized requirements
 
 ---
 
-# Weekly 2
+# Weekly 2 (31 - 01 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I understood the problem and, as a team, we defined an initial solution by identifying the main functionalities. We collaboratively prioritized the requirements and divided the specification of the SHALL requirements among the team members. | I did not face any issues thanks to effective teamwork. | I will start understanding our development approach by setting up the required tools and reviewing fundamental concepts.
@@ -20,7 +20,7 @@ As a result, the product vision was established and the prioritized requirements
 
 ---
 
-# Weekly 3
+# Weekly 3 (07 - 02 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao |
