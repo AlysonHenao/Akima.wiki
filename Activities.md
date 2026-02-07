@@ -6,7 +6,7 @@
 
 # 2. Requirements Prioritization 
 
-###  Owners
+Owners
 
 1. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO  view A dashboard displaying the status of orders within 3 seconds. 
 2. THE Akima system SHALL PROVIDE the Owner WITH THE ABILITY TO create A product in the product catalog within 3 seconds.
@@ -22,7 +22,7 @@
 12. AFTER a customer uploads a payment receipt THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO confirm the associated order within 5 seconds. 
 
 
- ### Employees
+ Employees
 
 13. THE Akima system SHALL PROVIDE the employee WITH THE ABILITY TO update THE order status during the order fulfillment process, allowing the employee to mark the order as received, in preparation, and completed, within 5 seconds
 14. IF an employee accesses the orders module, THEN THE Akima system SHALL display THE list of orders assigned to that employe within 3 seconds.
@@ -33,7 +33,7 @@
 
 
 
-###  Customers
+ Customers
 
 19. WHILE the user is on the home page THE Akima System SHALL display THE product catalog within 5 seconds.
 20. THE Akima System SHALL PROVIDE the user WITH THE ABLITY TO view THE detailed product information within 2 seconds.
@@ -46,8 +46,7 @@
 27. Write reviews about products and/or services. (C)
 
 
-
-###  All Users
+ All Users
 
 28. THE Akima system SHALL PROVIDE all users WITH THE ABILITY TO log in THE platform through a login interface, within 3 seconds.
 29. Edit personal account information. (C)
