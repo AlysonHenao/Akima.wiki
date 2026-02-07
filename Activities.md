@@ -21,7 +21,6 @@
 11. Record financial transactions. (C)
 12. AFTER a customer uploads a payment receipt THE Akima system SHALL PROVIDE the owner WITH THE ABILITY TO confirm the associated order within 5 seconds. 
 
----
 
 ## Employees
 
@@ -32,7 +31,7 @@
 17. View product preparation guidelines. (C)
 18. Update inventory stock levels. (C)
 
----
+
 
 ## Customers
 
@@ -46,7 +45,7 @@
 26. AFTER the client receives an order confirmation THE Akima system SHALL PROVIDE the client WITH THE ABILITY TO upload A payment receipt within 3 seconds
 27. Write reviews about products and/or services. (C)
 
----
+
 
 ## All Users
 
