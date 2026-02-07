@@ -20,6 +20,6 @@
 
 # 3. Video
 
-# 4. [project Managment ](url)
+# [4. project Managment ](https://github.com/AlysonHenao/Akima/wiki)
 
 
