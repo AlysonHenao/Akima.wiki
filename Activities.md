@@ -3,6 +3,7 @@
 
 2. [Requirements Prioritization. ](https://github.com/AlysonHenao/Akima/wiki/Activities#2-requirements-prioritization)
 
+---
 
 # 1. Vision Board
 
