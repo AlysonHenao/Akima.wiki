@@ -3,9 +3,7 @@
 
 #  [Activities](https://github.com/AlysonHenao/Akima/wiki/Activities)
 
-# Deliverables
-
-## - [Deliverable 1](https://github.com/AlysonHenao/Akima/wiki/Deliverable-1)
+#- [Deliverable 1](https://github.com/AlysonHenao/Akima/wiki/Deliverable-1)
 
 
 
