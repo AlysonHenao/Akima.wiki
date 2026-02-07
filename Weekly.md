@@ -1,7 +1,9 @@
 # Week
-[1](url)
-[2](url)
-[3](url)
+[1](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-1)
+
+[2](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-2)
+
+[3](https://github.com/AlysonHenao/Akima/wiki/Weekly#weekly-3)
 
 # Weekly 1
 
