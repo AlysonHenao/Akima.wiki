@@ -14,7 +14,7 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | I focused on understanding the problem and proposing an initial solution. Together with my team, we discussed different alternatives and defined a realistic objective that everyone agreed on. | I did not face any major problems, as the team collaboration allowed us to clarify ideas and reach consensus effectively. | I plan to start understanding how we will approach the development process, including setting up the necessary tools and reviewing and learning basic concepts required for the project.
 | Emily Cardona |
 | Jose Sanchez |
-| Juan Jose Osorio |
+| Juan Jose Osorio | Have a deeper understading of the product we are going to make. | I Didn't have any major problems. | Rewrite some requirements in the requested format, set up the tools for the development process.
 | Samuel Moncada |
 
 ---
