@@ -1,13 +1,7 @@
 # Reports
 [Weekly meetings](https://github.com/AlysonHenao/Akima/wiki/Weekly)
 
-# Weekly 1
 
-During this week, the entire team focused on understanding the problem to be solved and defining the initial scope of the project.
-
-Research activities were carried out on Akima's business domain, identifying the actors in the system, and gathering functional requirements.
-
-As a result, the product vision was established and the prioritized requirements were documented, which will serve as the basis for the following sprints.
 ## Vision Board
 
 <img width="757" height="766" alt="image" src="https://github.com/user-attachments/assets/3374e011-692e-4c9e-9d68-078bf1089946" />
