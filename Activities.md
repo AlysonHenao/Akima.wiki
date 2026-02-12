@@ -73,8 +73,6 @@ AFTER a user places an order, THE system SHALL send A notification to the owner 
 
 ¿Cuántos emprendimientos con gran talento artesanal se quedan pequeños simplemente por no tener un sistema que los organice?
 
-Buenas tardes.
-
 Nuestro proyecto se llama **Akima**, y está desarrollado por Alyson Henao, Emily Cardona, Jose Miguel Sanchez, Samuel Moncada y Juan José Osorio.
 
 Akima nace a partir de una necesidad real dentro de un emprendimiento de ropa tejida a crochet. Actualmente, la gestión de pedidos, inventario de hilos y seguimiento de fabricación se realiza de manera manual y desorganizada, lo que genera problemas como pérdida de tiempo, falta de trazabilidad en la producción, retrasos en respuestas y poca visibilidad del estado de las ventas.
