@@ -37,7 +37,6 @@ The system allows for the management and verification of payments via transfers 
 The Akima system will develop a digital platform that allows for the centralization and automation of the main processes of the venture, including sales management, orders, and inventory.The system will offer a control panel for general business administration, facilitating the registration, updating, and removal of products, the control of inventory entries and exits, and the tracking of order status. It will also allow for the management of internal users such as owners and employees, as well as customer access to a product catalog with detailed information, the creation of orders using a shopping cart, and the ability to check the status of their purchases. It will also include features for managing and verifying payments through receipt registration.
 
 ## 1.2. Product functions
-# 1.2 Product Functions
 
 The Akima system will be a web-based e-commerce platform designed to support the sale, production, and delivery management of handmade crochet products. The system integrates commercial, operational, and manufacturing processes into a single platform. Its main product functions are described below.
 
