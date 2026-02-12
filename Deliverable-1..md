@@ -22,7 +22,8 @@
 Akima is being developed as a digital application that integrates with commercial management for a venture dedicated to the sale of crocheted products. Currently, most of the business processes (sales, orders, inventory, and customer communication) are carried out manually and through social networks such as Instagram and WhatsApp, which generates rework, operational errors, and a high administrative burden.
 The system is a technological solution that allows for the centralization, automation, and organization of key business processes, facilitating internal administration and improving the customer shopping experience.
 
- *Relationship with Other Systems*
+ **Relationship with Other Systems**
+
 The Akima system has other systems and tools that support its functionality, including:
 * Social media:  
 Akima uses these networks as channels for promotion and customer contact. Akima centralizes information that was previously managed manually by these means, but does not replace them as marketing channels.
