@@ -104,7 +104,9 @@ No specialized hardware or advanced technical knowledge is required.
 
 ## 1.4. Limitations
 
-The Akima system is developed as an academic project and is therefore constrained by deadlines, limited technical resources, and a scope mainly focused on essential functionalities. In addition, it is conceived as a functional prototype rather than a definitive commercial solution. From a technological perspective, the system uses Python and the Django framework, with SQLite as the database engine, which influences architectural decisions and may restrict integration with external enterprise services or high-performance environments. Furthermore, the payment process relies on manual verification through the upload of proof of payment by the customer, meaning that order confirmation is not automatic and may cause delays. Finally, the system is designed to support a small handmade crochet business, so its architecture is oriented toward small to medium operational volumes rather than large-scale enterprise operations.
+The Akima system is developed as an academic project and is therefore constrained by deadlines, limited technical resources, and a scope mainly focused on essential functionalities. In addition, it is conceived as a functional prototype rather than a definitive commercial solution. 
+From a technological perspective, the system uses Python and the Django framework, with SQLite as the database engine, which influences architectural decisions and may restrict integration with external enterprise services or high-performance environments.
+Furthermore, the payment process relies on manual verification through the upload of proof of payment by the customer, meaning that order confirmation is not automatic and may cause delays. Finally, the system is designed to support a small handmade crochet business, so its architecture is oriented toward small to medium operational volumes rather than large-scale enterprise operations.
 
 
 # 2. Specific requirements
