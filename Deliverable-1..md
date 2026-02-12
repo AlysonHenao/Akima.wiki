@@ -21,44 +21,46 @@ The Akima system will develop a digital platform that allows for the centralizat
 # 2. Specific requirements
 
 ## 2.1. Functions
+
 ID | Requirement
---- | ---
+-- | --
 RF-01 | WHILE the customer is on the home page THE Akima system SHALL display THE product catalog within 5 seconds.
 RF-02 | THE Akima system SHOULD PROVIDE the customer WITH THE ABILITY TO search products in the catalog displaying THE corresponding results within 3 seconds.
 RF-03 | THE Akima system COULD PROVIDE the customer WITH THE ABILITY TO filter products from the catalog displaying THE products that match the selected criteria.
-RF-04 | IF the customer selects a product from the catalog THEN THE Akima system SHALL display THE detailed information about the selected product within 2 seconds.
+RF-04 | IF the customer selects a product from the catalog, THEN THE Akima system SHALL display THE detailed information about the selected product within 2 seconds.
 RF-05 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO customize A product by selecting size and color within 2 seconds.
 RF-06 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO add A customized product to THE shopping cart within 3 seconds.
 RF-07 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO place AN order IF AND ONLY IF at least one product has been added to the cart within 5 seconds.
 RF-08 | AFTER the customer places an order THE Akima system SHALL display THE payment methods within 2 seconds.
 RF-09 | AFTER the customer places an order THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO upload A proof of payment within 5 seconds.
 RF-10 | AFTER the administrator confirms payment THE Akima system SHOULD notify THE customer of the order confirmation within 5 seconds.
-RF-11 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO check THE status of their orders by displaying THE updated status correctly.
-RF-12 | THE Akima system SHALL PROVIDE all users WITH THE ABILITY TO register on THE platform within 5 seconds.
+RF-11 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO check THE status of their orders by displaying the updated status correctly.
+RF-12 | THE Akima system SHALL PROVIDE all users WITH THE ABILITY to register on THE platform within 5 seconds.
 RF-13 | IF the user enters correct credentials THEN THE Akima system SHALL allow THE user to log in to THE platform within 5 seconds.
 RF-14 | THE Akima system SHOULD PROVIDE all users WITH THE ABILITY TO edit THE personal account information within 5 seconds.
 RF-15 | WHILE the customer is on the home page THE Akima system SHOULD display THE available communication channels within 3 seconds.
-RF-16 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO add THE supplies and their quantities to THE employee’s personal inventory within 5 seconds.
+RF-16 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY to add THE supplies and their quantities to the employee’s personal inventory within 5 seconds.
 RF-17 | WHILE the employee is in the order module THE Akima system SHALL display THE list of assigned products and their details within 3 seconds.
 RF-18 | IF the employee is assigned a new product THEN THE Akima system SHALL notify THE employee within 2 seconds.
-RF-19 | AS SOON AS the employee starts THE manufacturing process of A product THEN THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO record THE initial quantity of EACH supply to be used within 5 seconds.
-RF-20 | AFTER completing THE manufacture of A product THEN THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO record THE quantity of leftover supplies within 2 seconds.
-RF-21 | AFTER the employee records THE quantity of leftover supplies for A product THEN THE Akima system COULD update THE employee’s personal inventory within 3 seconds.
-RF-22 | IF the employee manufactures A product not associated with A sale THEN THE Akima system COULD register THE product as available stock within 5 seconds.
-RF-23 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO consult THE manufacturing information of A product within 5 seconds.
-RF-24 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO assign roles to users within 3 seconds.
-RF-25 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO assign products to employees within 3 seconds.
-RF-26 | IF A customer uploads A proof of payment THEN THE Akima system SHALL notify THE administrator within 2 seconds.
-RF-27 | AFTER A customer uploads A proof of payment THEN THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO confirm THE payment within 5 seconds.
-RF-28 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO create products in THE catalog within 3 seconds.
-RF-29 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO edit products in THE catalog within 3 seconds.
-RF-30 | IF THE administrator selects AN order THEN THE Akima system SHALL show THE complete order and customer information within 3 seconds.
+RF-19 | AS SOON AS the employee starts the manufacturing process of a product THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO record THE initial quantity of each supply to be used within 5 seconds.
+RF-20 | AFTER completing the manufacture of a product THE Akima system COULD PROVIDE the employee WITH THE ABILITY to record THE quantity of leftover supplies within 2 seconds.
+RF-21 | AFTER the employee records the quantity of leftover supplies for a product THE Akima system COULD update THE employee’s personal inventory within 3 seconds.
+RF-22 | IF the employee manufactures a product not associated with a sale THEN THE Akima system COULD register THE product as available stock within 5 seconds.
+RF-23 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO consult THE manufacturing information of a product within 5 seconds.
+RF-24 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY to assign roles to users within 3 seconds.
+RF-25 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY to assign products to employees within 3 seconds.
+RF-26 | IF a customer uploads a proof of payment THEN THE Akima system SHALL notify THE administrator within 2 seconds.
+RF-27 | AFTER a customer uploads a proof of payment THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO confirm THE payment within 5 seconds.
+RF-28 | THE Akima system SHALL provide the administrator WITH THE ABILITY TO create products in the catalog within 3 seconds.
+RF-29 | THE Akima system SHALL provide the administrator WITH THE ABILITY TO edit products in the catalog within 3 seconds.
+RF-30 | IF the administrator selects an order THEN THE Akima system SHALL show THE complete order and customer information within 3 seconds.
 RF-31 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO view THE employee information within 5 seconds.
 RF-32 | THE Akima system COULD PROVIDE the administrator WITH THE ABILITY TO manually record financial transactions within 3 seconds.
 RF-33 | THE Akima system COULD PROVIDE the administrator WITH THE ABILITY TO edit financial transactions manually within 3 seconds.
-RF-34 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO add THE manufacturing process related to A product within 5 seconds.
-RF-35 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO edit THE manufacturing process related to A product within 5 seconds.
-RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH THE ABILITY TO modify THE status of AN order manually within 3 seconds.
+RF-34 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO add THE manufacturing process related to a product within 5 seconds.
+RF-35 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO edit THE manufacturing process related to a product within 5 seconds.
+RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH THE ABILITY TO modify THE status of an order manually within 3 seconds.
+
 
 ## 2.2. Usability requirements
 
