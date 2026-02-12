@@ -44,25 +44,25 @@ The Akima system will be used by three main groups: Customers, Employees, and Ad
 
 **Customers**
 
-*Customers access the web platform to browse products, customize them, place orders, upload payment proofs, and check order status.
+* Customers access the web platform to browse products, customize them, place orders, upload payment proofs, and check order status.
 They are expected to have basic knowledge of using web browsers and navigating websites. No advanced technical skills are required.
 The interface must be simple, clear, and easy to use.
 
 **Employees**
 
-*Employees use the system to view assigned products, record manufacturing information, and manage supply quantities.
+* Employees use the system to view assigned products, record manufacturing information, and manage supply quantities.
 They are expected to have basic computer skills and experience using web applications.
 The system should provide clear sections and simple data-entry processes.
 
 **Administrators**
 
-*Administrators manage products, orders, payments, roles, and users.
+* Administrators manage products, orders, payments, roles, and users.
 They are expected to have moderate experience using web-based management systems, but no programming knowledge is required.
 The system must provide organized access to administrative functions and secure authentication.
 
 **General Characteristics**
 
-*The system will be accessed exclusively through a web browser.
+* The system will be accessed exclusively through a web browser.
 Users require basic computer skills and internet access.
 No specialized hardware or advanced technical knowledge is required.
 
