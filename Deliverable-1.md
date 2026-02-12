@@ -40,37 +40,37 @@ The Akima system will develop a digital platform that allows for the centralizat
 
 The Akima system will be a web-based e-commerce platform designed to support the sale, production, and delivery management of handmade crochet products. The system integrates commercial, operational, and manufacturing processes into a single platform. Its main product functions are described below.
 
-## Product Catalog and Browsing
+**Product Catalog and Browsing**:
 The system allows customers to view a digital catalog of crochet products available for sale. Products are organized by categories and include detailed information such as descriptions, colors, sizes, and other relevant attributes. Customers can search and filter products to easily find items of interest.
 
-## Product Customization
+**Product Customization**:
 Akima enables customers to customize certain products before purchase by selecting available options such as size and color, ensuring that handmade items meet customer preferences.
 
-## Shopping Cart and Order Management
+**Shopping Cart and Order Management**:
 The system provides a shopping cart that allows customers to add customized or standard products before completing a purchase. Customers can place orders, receive order confirmations, and consult the status of their orders at any time.
 
-## Payment Management
+**Payment Management**:
 Akima supports payment handling through the upload of proof of payment by customers. The Owners review and confirm payments. Once confirmed, the system updates the order information and notifies the customer accordingly.
 
-## User Account Management
-The platform allows users to register, log in, and manage their personal account information. The system supports three user roles: **Customers, Employees, and Owners**, each with specific permissions and access levels.
+**User Account Management**:
+The platform allows users to register, log in, and manage their personal account information. The system supports three user roles: _Customers, Employees, and Owners_, each with specific permissions and access levels.
 
-## System Management by Owners
+**System Management by Owners**:
 The Owners manage the product catalog by creating, editing, and deleting products. They oversee orders, access customer information related to specific orders, assign permissions to users, record financial transactions, and manage manufacturing processes associated with products.
 
-## Production and Manufacturing Management
+**Production and Manufacturing Management**:
 The system supports internal production processes. Employees can view assigned products, receive notifications of new assignments, consult manufacturing information, and record supply usage and leftover materials. The system maintains inventory records related to the production of crochet items and allows products manufactured outside a specific sale to be registered as available stock.
 
-## Inventory Management
+**Inventory Management**:
 Akima includes inventory control features for both finished products and supplies used in manufacturing. Employees and Owners can update stock levels and track materials associated with product preparation.
 
-## Order Fulfillment and Delivery Tracking
+**Order Fulfillment and Delivery Tracking**:
 Employees and Owners can update order statuses during preparation, shipping, and completion stages. Customers can monitor the progress of their orders through system status updates.
 
-## Communication and Notifications
+**Communication and Notifications**:
 The system provides communication channels for customers to contact the business. It also generates notifications for key events such as new orders, order assignments, payment uploads, and order confirmations.
 
-## Financial Management
+**Financial Management**:
 Akima allows Owners to record and manage financial transactions related to orders and payments, supporting the overall financial control of the business.
 
 
