@@ -68,7 +68,7 @@ AFTER a user places an order, THE system SHALL send A notification to the owner 
 
 ---
 
-# 3. Elevator pitch:
+# 3. Elevator pitch
 
 
 ¿Cuántos emprendimientos con gran talento artesanal se quedan pequeños simplemente por no tener un sistema que los organice?
