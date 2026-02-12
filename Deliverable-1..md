@@ -18,7 +18,9 @@
 # 1. Introduction
 
 ## 1.1. Product perspective
- *System Context*
+
+ **System Context**
+
 Akima is being developed as a digital application that integrates with commercial management for a venture dedicated to the sale of crocheted products. Currently, most of the business processes (sales, orders, inventory, and customer communication) are carried out manually and through social networks such as Instagram and WhatsApp, which generates rework, operational errors, and a high administrative burden.
 The system is a technological solution that allows for the centralization, automation, and organization of key business processes, facilitating internal administration and improving the customer shopping experience.
 
@@ -40,27 +42,27 @@ The Akima system will develop a digital platform that allows for the centralizat
 
 The Akima system will be used by three main groups: Customers, Employees, and Administrators. Each group has different responsibilities and levels of system interaction.
 
-Customers
+**Customers**
 
-Customers access the web platform to browse products, customize them, place orders, upload payment proofs, and check order status.
+*Customers access the web platform to browse products, customize them, place orders, upload payment proofs, and check order status.
 They are expected to have basic knowledge of using web browsers and navigating websites. No advanced technical skills are required.
 The interface must be simple, clear, and easy to use.
 
-Employees
+**Employees**
 
-Employees use the system to view assigned products, record manufacturing information, and manage supply quantities.
+*Employees use the system to view assigned products, record manufacturing information, and manage supply quantities.
 They are expected to have basic computer skills and experience using web applications.
 The system should provide clear sections and simple data-entry processes.
 
-Administrators
+**Administrators**
 
-Administrators manage products, orders, payments, roles, and users.
+*Administrators manage products, orders, payments, roles, and users.
 They are expected to have moderate experience using web-based management systems, but no programming knowledge is required.
 The system must provide organized access to administrative functions and secure authentication.
 
-General Characteristics
+**General Characteristics**
 
-The system will be accessed exclusively through a web browser.
+*The system will be accessed exclusively through a web browser.
 Users require basic computer skills and internet access.
 No specialized hardware or advanced technical knowledge is required.
 
