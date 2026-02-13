@@ -159,6 +159,32 @@ RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH T
 
 ## 2.3. Logical database requirements
 
+ID | Requirement
+-- | --
+LDR-01 | A Usuario has `id`, `email`, `contraseña`, `rol`, `nombre`, `apellido`, `telefono`, `direccion`, and `ciudad`.
+LDR-02 | `rol` in Usuario must be one of: "Administrador", "Empleado", "Cliente".
+LDR-03 | A Pedido has `id`, `id_usuario` (FK), `fecha_pedido`, `subtotal`, `descuento`, `total`, `estado`, and `nota_cliente`.
+LDR-04 | `estado` in Pedido must be one of: "Pendiente confirmación", "Confirmado", "En producción", "Completado", "Cancelado", "Enviado", "Entregado".
+LDR-05 | A Comprobante_pago has `id`, `id_pedido` (FK), `id_metodo_pago` (FK), `archivo_url`, `monto`, `fecha_subida`, `confirmado`, and `fecha_confirmacion`.
+LDR-06 | A Metodo_pago has `id`, `nombre`, `instrucciones`, and `activo`.
+LDR-07 | A Pedido_detalle has `id`, `id_pedido` (FK), `id_producto` (FK), `id_producto_color` (FK), `talla`, `cantidad`, `precio_unitario`, and `subtotal`.
+LDR-08 | `talla` in Pedido_detalle must be one of: "XS", "S", "M", "L", "XL", "XXL", "Única".
+LDR-09 | A Producto has `id`, `categoria`, `nombre`, `descripcion`, `precio`, `stock`, `tiempo_fabricacion`, `activo`, `guia_fabricacion`, and `guia_tallas`.
+LDR-10 | A Producto_color has `id`, `id_producto` (FK), `id_color_general` (FK), and `disponible`.
+LDR-11 | A Color_general has `id` and `nombre`.
+LDR-12 | An Insumo has `id`, `tipo`, `marca`, `referencia`, `color`, `id_color_general` (FK), `codigo_hex`, `cantidad`, and `precio`.
+LDR-13 | A Producto_color_insumo has `id`, `id_producto_color` (FK), `id_insumo` (FK), and `cantidad_necesaria`.
+LDR-14 | A Producto_imagen has `id`, `id_producto` (FK), and `url_imagen`.
+LDR-15 | An Inventario_empleado has `id`, `id_usuario` (FK), `id_insumo` (FK), `cantidad_disponible`, and `ultima_actualizacion`.
+LDR-16 | A Tarea_insumo has `id`, `id_tarea` (FK), `id_insumo` (FK), `cantidad_inicial`, and `cantidad_sobrante`.
+LDR-17 | A Tarea_produccion has `id`, `id_detalle_pedido` (FK), `id_usuario` (FK), `fecha_asignacion`, `fecha_inicio`, `fecha_finalizacion`, `estado`, `id_producto` (FK), and `especificacion`.
+LDR-18 | `estado` in Tarea_produccion must be one of: "Pendiente", "En proceso", "Completada", "Pausada", "Cancelada".
+LDR-19 | A Set_producto has `id`, `id_producto_set` (FK), `id_producto_individual` (FK), `cantidad`, and `precio_set`.
+LDR-20 | A Movimiento_financiero has `id`, `categoria`, `tipo`, `concepto`, `monto`, `fecha_movimiento`, `id_pedido` (FK), `id_usuario` (FK), `comprobante_url`, and `notas`.
+LDR-21 | `tipo` in Movimiento_financiero must be one of: "Ingreso", "Egreso".
+LDR-22 | `categoria` in Movimiento_financiero must be one of: "Venta", "Compra insumos", "Pago empleado", "Gastos operativos", "Otros ingresos", "Otros egresos".
+
+
 ## 2.4. Constraints
 
 # 3. Video
