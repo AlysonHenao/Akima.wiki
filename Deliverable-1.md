@@ -157,6 +157,14 @@ RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH T
 
 ## 2.2. Usability requirements
 
+Usability refers to the degree to which the Akima web system can be used by Owners, Employees, and Customers to achieve their specified goals with effectiveness, efficiency, and satisfaction in a web browser environment (desktop and mobile devices). The system is intended to be used by customers with basic digital skills, as well as business owners and employees, under normal internet conditions.
+
+The system shall ensure effectiveness by allowing users to complete their primary tasks accurately and completely. At least 95% of customers shall successfully view products, add products to the shopping cart, and place an order on their first attempt without assistance. At least 98% of Owners and Employees shall successfully create, edit, and delete products, as well as update order statuses, without system errors. The system shall strictly prevent order placement unless at least one product has been added to the shopping cart. All validation errors shall display clear and corrective messages to guide the user.
+
+The system shall ensure efficiency by complying with the defined response time requirements. Login and dashboard access shall occur within 3 seconds. Product catalog display shall occur within 5 seconds. Viewing product details and adding products to the cart shall occur within 2 seconds. Order placement and order status updates shall occur within 5 seconds. Uploading payment receipts and displaying order confirmations shall occur within 3 seconds. Notifications related to new or assigned orders shall be delivered within 5 seconds. Additionally, the checkout process shall not exceed five interaction steps.
+
+The system shall ensure satisfaction by providing a visually appealing, intuitive, and consistent interface. At least 85% of customers shall rate the interface as visually appealing, and at least 90% of users shall rate navigation as easy (4 or higher on a 5-point Likert scale). The system shall maintain consistent design elements across all pages and shall be fully responsive, ensuring proper usability on mobile devices without requiring zoom.
+
 ## 2.3. Logical database requirements
 
 ID | Requirement
@@ -186,6 +194,18 @@ LDR-22 | `categoria` in Movimiento_financiero must be one of: "Venta", "Compra i
 
 
 ## 2.4. Constraints
+
+Constraints are requirements that limit the design and implementation options of the Akima system by imposing fixed boundaries and conditions.
+
+The system shall be developed exclusively as a web-based application accessible through standard desktop and mobile web browsers. The development of native mobile applications is outside the scope of this project. The system shall require an active internet connection for all core functionalities.
+
+The system design shall comply with the response time limitations defined in Section 2.2, ensuring that performance does not degrade below the specified thresholds.
+
+The system shall implement role-based access control, restricting functionalities according to the defined user roles (Owner, Employee, Customer). All users shall be required to authenticate before accessing restricted system features.
+
+The system shall enforce non-overridable business rules, including the restriction that orders cannot be placed without at least one product in the shopping cart, orders cannot be confirmed without a payment receipt upload, and order status transitions must follow the predefined workflow.
+
+Customer data, order information, and financial records shall be stored securely and accessible only to authorized users. The system scope shall be strictly limited to the functionalities defined in the approved requirements specification.
 
 # 3. Video
 
