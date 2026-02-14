@@ -29,3 +29,13 @@ As a result, the product vision was established and the prioritized requirements
 | Juan Jose Osorio | I Rewrite some requirements in the requested format also  did the workshop and understood how it can be applied to the project.| The definition of some requirements was complicated. | Start Working on the first deliverable and on the requeriments i have to develop.
 | Samuel Moncada | Analyze the requirements in detail to find adjustments that may be necessary to improve the project, and study the use of the tools we will use throughout the project. | There were no problems, but there were a few minor questions. | We will begin working on the first deliverable and the development of the requirements.
 
+—-
+
+# Weekly 3
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao |
+| Emily Cardona |
+| Jose Sanchez |
+| Juan Jose Osorio |
+| Samuel Moncada |
