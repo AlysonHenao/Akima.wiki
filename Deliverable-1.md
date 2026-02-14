@@ -157,13 +157,13 @@ RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH T
 
 ## 2.2. Usability requirements
 
-Usability refers to the degree to which the Akima web system can be used by Owners, Employees, and Customers to achieve their specified goals with effectiveness, efficiency, and satisfaction in a web browser environment (desktop and mobile devices). The system is intended to be used by customers with basic digital skills, as well as business owners and employees, under normal internet conditions.
-
-The system shall ensure effectiveness by allowing users to complete their primary tasks accurately and completely. At least 95% of customers shall successfully view products, add products to the shopping cart, and place an order on their first attempt without assistance. At least 98% of Owners and Employees shall successfully create, edit, and delete products, as well as update order statuses, without system errors. The system shall strictly prevent order placement unless at least one product has been added to the shopping cart. All validation errors shall display clear and corrective messages to guide the user.
-
-The system shall ensure efficiency by complying with the defined response time requirements. Login and dashboard access shall occur within 3 seconds. Product catalog display shall occur within 5 seconds. Viewing product details and adding products to the cart shall occur within 2 seconds. Order placement and order status updates shall occur within 5 seconds. Uploading payment receipts and displaying order confirmations shall occur within 3 seconds. Notifications related to new or assigned orders shall be delivered within 5 seconds. Additionally, the checkout process shall not exceed five interaction steps.
-
-The system shall ensure satisfaction by providing a visually appealing, intuitive, and consistent interface. At least 85% of customers shall rate the interface as visually appealing, and at least 90% of users shall rate navigation as easy (4 or higher on a 5-point Likert scale). The system shall maintain consistent design elements across all pages and shall be fully responsive, ensuring proper usability on mobile devices without requiring zoom.
+ID | Requirement
+-- | --
+UR-01 | If a technical or validation error occurs, THEN the Akima System COULD display a clear, non-technical message explaining the issue and suggesting the next step (e.g., “Invalid password” or “Add at least one product to continue”). Messages should appear within 1 second and remain visible for at least 3 seconds.
+UR-02 | THE Akima System SHOULD PROVIDE AN intuitive and logically structured interface that allow users to navigate the product catalog, shopping cart, and orders easily.
+UR-03 | THE Akima System SHOULD maintain visual consistency (layout, typography, buttons, spacing, and color palette) across all modules (catalog, cart, orders, inventory, and administration) using a unified web style guide.
+UR-04 | THE Akima System COULD ensure responsive performance under normal load conditions. Main pages (login, catalog, dashboard, and orders) that load within 3 seconds using a standard internet connection.
+UR-05 | THE Akima System COULD provide confirmation for critical actions (e.g., deleting products or canceling orders).
 
 ## 2.3. Logical database requirements
 
