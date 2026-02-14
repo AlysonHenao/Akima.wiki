@@ -127,7 +127,7 @@ RF-07 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO place AN
 RF-08 | AFTER the customer places an order THE Akima system SHALL display THE payment methods within 2 seconds.
 RF-09 | AFTER the customer places an order THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO upload A proof of payment within 5 seconds.
 RF-10 | AFTER the administrator confirms payment THE Akima system SHOULD notify THE customer of the order confirmation within 5 seconds.
-RF-11 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO check THE status of their orders by displaying the updated status correctly.
+RF-11 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO check THE status of their orders by displaying the updated status correctly ( Payment under review,Payment confirmed, In production, Completed, Delivering, Delivered).
 RF-12 | THE Akima system COULD PROVIDE all users WITH THE ABILITY to register on THE platform within 5 seconds.
 RF-13 | IF the user enters correct credentials THEN THE Akima system COULD allow THE user to log in to THE platform within 5 seconds.
 RF-14 | THE Akima system COULD PROVIDE all users WITH THE ABILITY TO edit THE personal account information within 5 seconds.
