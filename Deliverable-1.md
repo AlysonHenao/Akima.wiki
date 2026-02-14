@@ -208,6 +208,7 @@ The system shall enforce non-overridable business rules, including the restricti
 Customer data, order information, and financial records shall be stored securely and accessible only to authorized users. The system scope shall be strictly limited to the functionalities defined in the approved requirements specification.
 
 # 3. Video
+[Link video](https://youtu.be/c-dBXV_iV6E?si=8Z6P9gDfKA2_VN2m)
 
 # 4. [Project Management ](https://github.com/AlysonHenao/Akima/wiki)
 
