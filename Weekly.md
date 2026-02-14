@@ -37,5 +37,5 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | I drafted the functional requirements specification and database logic requirements for deliverable 1. | When drafting the functional requirements, I went into great detail and then had to delete and modify a few with a realistic view of the scope of the project. | I will complete my assigned requirements for the first sprint. 
 | Emily Cardona |
 | Jose Sanchez |
-| Juan Jose Osorio |
+| Juan Jose Osorio |I wrote the user characteristics for the deliverable 1 , organize the Wiki , and apply the knowledge from the workshop to the project to initialize Django. |  I Didn't have any major problems. | I'm going to complete my assigned requirements for the first sprint, understand the code of my team , and learn the pitch.
 | Samuel Moncada |
