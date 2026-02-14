@@ -140,7 +140,7 @@ RF-20 | AFTER completing the manufacture of a product THE Akima system COULD PRO
 RF-21 | AFTER the employee records the quantity of leftover supplies for a product THE Akima system COULD update THE employee’s personal inventory within 3 seconds.
 RF-22 | IF the employee manufactures a product not associated with a sale THEN THE Akima system COULD register THE product as available stock within 5 seconds.
 RF-23 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO consult THE manufacturing information of a product within 5 seconds.
-RF-24 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY to assign roles to users within 3 seconds.
+RF-24 | THE Akima system COULD PROVIDE the administrator WITH THE ABILITY to assign roles to users within 3 seconds.
 RF-25 | THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY to assign products to employees within 3 seconds.
 RF-26 | IF a customer uploads a proof of payment THEN THE Akima system SHALL notify THE administrator within 2 seconds.
 RF-27 | AFTER a customer uploads a proof of payment THE Akima system SHALL PROVIDE the administrator WITH THE ABILITY TO confirm THE payment within 5 seconds.
