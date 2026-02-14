@@ -120,7 +120,7 @@ ID | Requirement
 RF-01 | WHILE the customer is on the home page THE Akima system SHALL display THE product catalog within 5 seconds.
 RF-02 | THE Akima system SHOULD PROVIDE the customer WITH THE ABILITY TO search products in the catalog displaying THE corresponding results within 3 seconds.
 RF-03 | THE Akima system COULD PROVIDE the customer WITH THE ABILITY TO filter products from the catalog displaying THE products that match the selected criteria.
-RF-04 | IF the customer selects a product from the catalog, THEN THE Akima system SHALL display THE detailed information about the selected product within 2 seconds.
+RF-04 | IF the customer selects a product from the catalog, THEN THE Akima system SHALL display THE detailed information about the selected product (Available colors, estimated production time, and/or available stock ) within 2 seconds.
 RF-05 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO customize A product by selecting size and color within 2 seconds.
 RF-06 | AFTER the customer customized a product THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO add THE product to the shopping cart within 3 seconds.
 RF-07 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO place AN order IF AND ONLY IF at least one product has been added to the cart within 5 seconds.
@@ -128,12 +128,12 @@ RF-08 | AFTER the customer places an order THE Akima system SHALL display THE pa
 RF-09 | AFTER the customer places an order THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO upload A proof of payment within 5 seconds.
 RF-10 | AFTER the administrator confirms payment THE Akima system SHOULD notify THE customer of the order confirmation within 5 seconds.
 RF-11 | THE Akima system SHALL PROVIDE the customer WITH THE ABILITY TO check THE status of their orders by displaying the updated status correctly.
-RF-12 | THE Akima system SHALL PROVIDE all users WITH THE ABILITY to register on THE platform within 5 seconds.
-RF-13 | IF the user enters correct credentials THEN THE Akima system SHALL allow THE user to log in to THE platform within 5 seconds.
-RF-14 | THE Akima system SHOULD PROVIDE all users WITH THE ABILITY TO edit THE personal account information within 5 seconds.
-RF-15 | WHILE the customer is on the home page THE Akima system SHOULD display THE available communication channels within 3 seconds.
+RF-12 | THE Akima system COULD PROVIDE all users WITH THE ABILITY to register on THE platform within 5 seconds.
+RF-13 | IF the user enters correct credentials THEN THE Akima system COULD allow THE user to log in to THE platform within 5 seconds.
+RF-14 | THE Akima system COULD PROVIDE all users WITH THE ABILITY TO edit THE personal account information within 5 seconds.
+RF-15 | WHILE the customer is on the home page THE Akima system SHOULD display THE available communication channels (Whatsapp, Instagram, Mail) within 3 seconds.
 RF-16 | THE Akima system COULD PROVIDE the employee WITH THE ABILITY to add THE supplies and their quantities to the employee’s personal inventory within 5 seconds.
-RF-17 | WHILE the employee is in the order module THE Akima system SHALL display THE list of assigned products and their details within 3 seconds.
+RF-17 | WHILE the employee is in the order module THE Akima system SHALL display THE list of assigned products and their details (Colors, patterns, and size) within 3 seconds.
 RF-18 | IF the employee is assigned a new product THEN THE Akima system SHALL notify THE employee within 2 seconds.
 RF-19 | AS SOON AS the employee starts the manufacturing process of a product THE Akima system COULD PROVIDE the employee WITH THE ABILITY TO record THE initial quantity of each supply to be used within 5 seconds.
 RF-20 | AFTER completing the manufacture of a product THE Akima system COULD PROVIDE the employee WITH THE ABILITY to record THE quantity of leftover supplies within 2 seconds.
