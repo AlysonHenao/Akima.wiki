@@ -39,3 +39,14 @@ As a result, the product vision was established and the prioritized requirements
 | Jose Sanchez | I completed the functional requirements assigned to me. | I didn't have any problems or difficulties. | Talk to our assigned project manager and plan sprint two.
 | Juan Jose Osorio |I wrote the user characteristics for the deliverable 1 , organize the Wiki , and apply the knowledge from the workshop to the project to initialize Django. |  I Didn't have any major problems. | I'm going to complete my assigned requirements for the first sprint, understand the code of my team , and learn the pitch.
 | Samuel Moncada | I completed the requirements assigned to me for this sprint (RF-05 and RF-06) | I Didn't have any major problems. | I'm going to complete my assigned requirements for the second sprint
+
+---
+
+# Weekly 5 (21 - 02 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona | 
+| Jose Sanchez |
+| Juan Jose Osorio | Finished and deliver the first sprint, and make the review at class | Learning the pitch and managing my nerves and speed | Plan sprint 2 and meet with the project management group.
+| Samuel Moncada | 
