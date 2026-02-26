@@ -38,7 +38,7 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | I completed the requirements assigned to me for this sprint, and we all did well when presenting our project and received good feedback.|I Didn't have any important issues. | We adjusted what was important for the presentation and assigned the following requirements to be developed for sprint 2. 
 | Jose Sanchez | I completed the functional requirements assigned to me. | I didn't have any problems or difficulties. | Talk to our assigned project manager and plan sprint two.
 | Juan Jose Osorio |I wrote the user characteristics for the deliverable 1 , organize the Wiki , and apply the knowledge from the workshop to the project to initialize Django. |  I Didn't have any major problems. | I'm going to complete my assigned requirements for the first sprint, understand the code of my team , and learn the pitch.
-| Samuel Moncada | I completed the requirements assigned to me for this sprint (RF-05 and RF-06) | I Didn't have any major problems. | I'm going to complete my assigned requirements for the second sprint
+| Samuel Moncada | I did the explanation of the problem in deliverable 1 | I Didn't have any problems. | I'm going to complete my assigned requirements for the first sprint
 
 ---
 
@@ -49,4 +49,4 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | 
 | Jose Sanchez |
 | Juan Jose Osorio | Finished and deliver the first sprint, and make the review at class | Learning the pitch and managing my nerves and speed | Plan sprint 2 and meet with the project management group.
-| Samuel Moncada | 
+| Samuel Moncada | I completed the requirements assigned to me for this sprint (RF-05 and RF-06) | I Didn't have any major problems. |  I'm going to complete my assigned requirements for the second sprint
