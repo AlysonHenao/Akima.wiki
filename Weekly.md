@@ -35,7 +35,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I drafted the functional requirements specification and database logic requirements for deliverable 1. | When drafting the functional requirements, I went into great detail and then had to delete and modify a few with a realistic view of the scope of the project. | I will complete my assigned requirements for the first sprint. 
-| Emily Cardona | I completed the requirements assigned to me for this sprint, and we all did well when presenting our project and received good feedback.|I Didn't have any important issues. | We adjusted what was important for the presentation and assigned the following requirements to be developed for sprint 2. 
+| Emily Cardona | I reviewed the assigned requirements, shared my vision of what the visuals would look like and how they wanted them, and worked on them for the sprint delivery.|I Didn't have any important issues. |We will prepare for the first sprint presentation and share our progress. 
 | Jose Sanchez |  | | 
 | Juan Jose Osorio |I wrote the user characteristics for the deliverable 1 , organize the Wiki , and apply the knowledge from the workshop to the project to initialize Django. |  I Didn't have any major problems. | I'm going to complete my assigned requirements for the first sprint, understand the code of my team , and learn the pitch.
 | Samuel Moncada | I did the explanation of the problem in deliverable 1 | I Didn't have any problems. | I'm going to complete my assigned requirements for the first sprint
@@ -46,7 +46,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | 
-| Emily Cardona | 
+| Emily Cardona | I completed the requirements assigned to me for this sprint, and we all did well when presenting our project and received good feedback.| There were no problems. | We adjusted what was important for the presentation and assigned the following requirements to be developed for sprint 2. 
 | Jose Sanchez | I completed the functional requirements assigned to me. | I didn't have any problems or difficulties. | Talk to our assigned project manager and plan sprint two.
 | Juan Jose Osorio | Finished and deliver the first sprint, and make the review at class | Learning the pitch and managing my nerves and speed | Plan sprint 2 and meet with the project management group.
 | Samuel Moncada | I completed the requirements assigned to me for this sprint (RF-05 and RF-06) | I Didn't have any major problems. |  I'm going to complete my assigned requirements for the second sprint
