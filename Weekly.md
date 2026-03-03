@@ -45,7 +45,7 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 5 (21 - 02 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I created the necessary models for the sprint, reviewed my colleagues' progress, and completed my assigned RFs. | I had problems with my colleagues' different styles and integrating them correctly into GitHub. | I will carry out the planning for sprint 2. 
 | Emily Cardona | I completed the requirements assigned to me for this sprint, and we all did well when presenting our project and received good feedback.| There were no problems. | We adjusted what was important for the presentation and assigned the following requirements to be developed for sprint 2. 
 | Jose Sanchez | I completed the functional requirements assigned to me. | I didn't have any problems or difficulties. | Talk to our assigned project manager and plan sprint two.
 | Juan Jose Osorio | Finished and deliver the first sprint, and make the review at class | Learning the pitch and managing my nerves and speed | Plan sprint 2 and meet with the project management group.
