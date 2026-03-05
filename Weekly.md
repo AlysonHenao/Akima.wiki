@@ -59,5 +59,5 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | We planned sprint 2 and assigned tasks for deliverable 2, and we also met with the project managers. | I didn't have any problems. | I will start with the coding of the missing models and my assignments for deliverable 2.
 | Emily Cardona | 
 | Jose Sanchez | 
-| Juan Jose Osorio | 
+| Juan Jose Osorio | I got assigned my tasks for deliverable 2 , and meet with the project managerts.|I didn't have any problems| I will start my requiremnts for sprint 2 and do the class workshop.
 | Samuel Moncada | 
