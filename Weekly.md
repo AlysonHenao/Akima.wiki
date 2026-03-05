@@ -60,4 +60,4 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | 
 | Jose Sanchez | 
 | Juan Jose Osorio | I got assigned my tasks for deliverable 2 , and meet with the project managerts.|I didn't have any problems| I will start my requiremnts for sprint 2 and do the class workshop.
-| Samuel Moncada | 
+| Samuel Moncada | The group planned sprint 2 and assigned tasks for deliverable 2 | I dind't have any problems | I will start coding my requirements for deliverable 2
