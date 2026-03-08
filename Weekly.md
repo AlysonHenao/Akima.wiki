@@ -57,7 +57,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | We planned sprint 2 and assigned tasks for deliverable 2, and we also met with the project managers. | I didn't have any problems. | I will start with the coding of the missing models and my assignments for deliverable 2.
-| Emily Cardona | 
+| Emily Cardona | As a group, we reviewed the requirements for our sprint 2 and assigned them among ourselves.| I Didn't have any important issues. | I need to figure out how to implement my requirements with regard to both what already exists and what my colleagues are going to do. 
 | Jose Sanchez | 
 | Juan Jose Osorio | I got assigned my tasks for deliverable 2 , and meet with the project managerts.|I didn't have any problems| I will start my requiremnts for sprint 2 and do the class workshop.
 | Samuel Moncada | The group planned sprint 2 and assigned tasks for deliverable 2 | I dind't have any problems | I will start coding my requirements for deliverable 2
