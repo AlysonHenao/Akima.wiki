@@ -61,3 +61,13 @@ As a result, the product vision was established and the prioritized requirements
 | Jose Sanchez | 
 | Juan Jose Osorio | I got assigned my tasks for deliverable 2 , and meet with the project managerts.|I didn't have any problems| I will start my requiremnts for sprint 2 and do the class workshop.
 | Samuel Moncada | The group planned sprint 2 and assigned tasks for deliverable 2 | I dind't have any problems | I will start coding my requirements for deliverable 2
+
+---
+
+# Weekly 7 (07 - 03 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao |  
+| Jose Sanchez | 
+| Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
+| Samuel Moncada | The group planned sprint 2 and assigned tasks for deliverable 2 | I dind't have any problems | I will start coding my requirements for deliverable 2
