@@ -70,4 +70,4 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao |  
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
-| Samuel Moncada | The group planned sprint 2 and assigned tasks for deliverable 2 | I dind't have any problems | I will start coding my requirements for deliverable 2
+| Samuel Moncada | 
