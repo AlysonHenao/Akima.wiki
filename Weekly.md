@@ -67,7 +67,7 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 7 (07 - 03 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao |  
+| Alyson Henao | I started my assignments for deliverable 2. | I didn't have any problems | I will finish my tasks for deliverable 2 and continue coding.
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
 | Samuel Moncada | 
