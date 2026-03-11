@@ -99,7 +99,7 @@ Muchas gracias.
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/75b150eb-5bfd-4f99-beec-b915cf8ed5f6" />
 
-<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7702548b-1093-41c6-94aa-7c9cc6a12b40" />
+![WhatsApp Image 2026-03-11 at 2 03 16 PM](https://github.com/user-attachments/assets/54ad0826-c72f-48c4-8a6b-e3adfb95aa50)
 
 <img width="1600" height="1336" alt="image" src="https://github.com/user-attachments/assets/88b40957-d3ff-4ecf-a01e-b892b7e15fb7" />
 
