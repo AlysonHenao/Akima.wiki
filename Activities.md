@@ -2,6 +2,7 @@
 1. [Vision Board.](https://github.com/AlysonHenao/Akima/wiki/Activities#1-vision-board)
 2. [Requirements Prioritization. ](https://github.com/AlysonHenao/Akima/wiki/Activities#2-requirements-prioritization)
 3. [Elevator pitch](https://github.com/AlysonHenao/Akima/wiki/Activities#3-Elevator-pitch)
+4. [Diagrams](https://github.com/AlysonHenao/Akima/wiki/Activities#4-Diagrams)
 
 ---
 
@@ -95,7 +96,7 @@ Muchas gracias.
 
 ---
 
-# 3. Diagrams
+# 4. Diagrams
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/75b150eb-5bfd-4f99-beec-b915cf8ed5f6" />
 
