@@ -92,3 +92,14 @@ A diferencia de una tienda online tradicional, Akima no solo gestiona ventas, si
 Actualmente, el proyecto se encuentra en una fase inicial de desarrollo, en la cual ya hemos definido los requisitos funcionales del sistema, estructurado el modelo de base de datos y establecido la arquitectura basada en Django. Además, contamos con un demo preliminar que permite evidenciar el funcionamiento básico de algunas funcionalidades principales. En esta etapa, estamos consolidando los fundamentos conceptuales y técnicos del sistema para continuar con su implementación progresiva.
 
 Muchas gracias.
+
+---
+
+# 3. Diagrams
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/75b150eb-5bfd-4f99-beec-b915cf8ed5f6" />
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7702548b-1093-41c6-94aa-7c9cc6a12b40" />
+
+<img width="1600" height="1336" alt="image" src="https://github.com/user-attachments/assets/88b40957-d3ff-4ecf-a01e-b892b7e15fb7" />
+
