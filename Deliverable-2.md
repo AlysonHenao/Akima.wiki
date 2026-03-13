@@ -4,7 +4,7 @@
 
 <img width="1814" height="724" alt="image" src="https://github.com/user-attachments/assets/d7c88fdc-fbdc-4ced-b868-1ca3225f245f" />
 
-[Link en miro](https://miro.com/app/board/uXjVGzaJxhE=/)
+[Link en miro](https://miro.com/welcomeonboard/U3J3aUQxRUNDbGJiMm4rSnlYcnk1ZVJ2ZlFvSWxrZDRlcG1UMm5sWi93VVlnakFXcEx1LzFoVm9KUmFaVlFxUE1WQWFEQ3JJZWNNL2FLVEFZcTlNU1FLMHlxd2ZLYXNITHMweXhoR2pUWklZYUdsWXg1c2diVEh6amM2QXpPRlFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=803804956915)
 
 
 
