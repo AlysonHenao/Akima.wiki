@@ -1,6 +1,12 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 ## 1.2. Component Diagram
+
+<img width="1814" height="724" alt="image" src="https://github.com/user-attachments/assets/d7c88fdc-fbdc-4ced-b868-1ca3225f245f" />
+[Link en miro](https://miro.com/app/board/uXjVGzaJxhE=/)
+
+
+
 ## 1.3. Data Model
 <img alt="Data Model" src="https://github.com/user-attachments/assets/48fb04ec-91a6-44c0-94ac-2ff643cbeb94" />
 
