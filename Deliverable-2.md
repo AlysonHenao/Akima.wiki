@@ -5,6 +5,33 @@
 
 [Link Miro](https://miro.com/welcomeonboard/U3J3aUQxRUNDbGJiMm4rSnlYcnk1ZVJ2ZlFvSWxrZDRlcG1UMm5sWi93VVlnakFXcEx1LzFoVm9KUmFaVlFxUE1WQWFEQ3JJZWNNL2FLVEFZcTlNU1FLMHlxd2ZLYXNITHMweXhoR2pUWklZYUdsWXg1c2diVEh6amM2QXpPRlFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=803804956915)
 
+*App descriptions*
+
+`product` 
+
+Manages the Akima product catalog. Allows creating, editing and displaying
+products with their color variants, images, size guides and manufacturing
+guides. Also handles set composition and the system's base color catalog.
+
+`account` 
+
+Manages system users, both customers and employees. Covers registration,
+authentication and personal information editing. Also handles role
+assignment and the display of products assigned to each employee.
+
+`order` 
+
+Manages the full purchase flow of Akima. Covers the shopping cart, order
+creation, payment proof upload and confirmation, order status tracking
+and financial transaction records.
+
+`production`
+
+Manages the manufacturing process and supply inventory of Akima. Records
+available materials, tracks supply usage per
+product variant, manages the inventory assigned to each employee and
+documents the manufacturing process for each item.
+
 
 
 ## 1.3. Data Model
