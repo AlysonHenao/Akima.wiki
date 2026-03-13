@@ -1,15 +1,16 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 ## 1.2. Component Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/d7c88fdc-fbdc-4ced-b868-1ca3225f245f" />
 
-<img width="1814" height="724" alt="image" src="https://github.com/user-attachments/assets/d7c88fdc-fbdc-4ced-b868-1ca3225f245f" />
-
-[Link en miro](https://miro.com/welcomeonboard/U3J3aUQxRUNDbGJiMm4rSnlYcnk1ZVJ2ZlFvSWxrZDRlcG1UMm5sWi93VVlnakFXcEx1LzFoVm9KUmFaVlFxUE1WQWFEQ3JJZWNNL2FLVEFZcTlNU1FLMHlxd2ZLYXNITHMweXhoR2pUWklZYUdsWXg1c2diVEh6amM2QXpPRlFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=803804956915)
+[Link Miro](https://miro.com/welcomeonboard/U3J3aUQxRUNDbGJiMm4rSnlYcnk1ZVJ2ZlFvSWxrZDRlcG1UMm5sWi93VVlnakFXcEx1LzFoVm9KUmFaVlFxUE1WQWFEQ3JJZWNNL2FLVEFZcTlNU1FLMHlxd2ZLYXNITHMweXhoR2pUWklZYUdsWXg1c2diVEh6amM2QXpPRlFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=803804956915)
 
 
 
 ## 1.3. Data Model
-<img alt="Data Model" src="https://github.com/user-attachments/assets/48fb04ec-91a6-44c0-94ac-2ff643cbeb94" />
+<img alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/299e7463-9ae7-40a9-8be4-d8f58ab97b95" />
+
+[Link Lucidchart](https://lucid.app/lucidchart/0feade96-84c5-465e-93a3-e8e4e2fe4ca4/edit?viewport_loc=-4272%2C854%2C4963%2C1692%2C0_0&invitationId=inv_ffe05e01-e284-4f6c-a984-fc1ad6eefc98)
 
 # 2. Mockups
 ### Home:
@@ -18,7 +19,7 @@
 
 ### Customer:
 <br><img width="334" height="323" alt="image" src="https://github.com/user-attachments/assets/16036b53-ca4c-4e46-91e3-b6298c10810b" /> 
-<img height="323" alt="image" src="https://github.com/user-attachments/assets/02a6eb18-b4e2-4386-a0ce-868f1dc0e1ee" />
+<img alt="image" src="https://github.com/user-attachments/assets/02a6eb18-b4e2-4386-a0ce-868f1dc0e1ee" />
 
 ### Employee:
 <br><img width="500" alt="image" src="https://github.com/user-attachments/assets/e2845aa6-0dc7-4742-9059-d4d98101e315" />
@@ -26,9 +27,9 @@
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/efd92c03-67a1-4bd1-91cd-2f0f22bc989c" />
 
 ### Administrator:
-<br><img width="735" height="383" alt="image" src="https://github.com/user-attachments/assets/4f3bd39b-8e40-42f6-821b-8e6605faee83" />
-<br><img width="733" height="385" alt="image" src="https://github.com/user-attachments/assets/e52c8141-7d37-42a4-9562-c3900e047c3c" />
-<br><img width="749" height="389" alt="image" src="https://github.com/user-attachments/assets/43403340-c6f7-45d0-bce5-7db47405ad05" />
+<br><img width="500" alt="image" src="https://github.com/user-attachments/assets/4f3bd39b-8e40-42f6-821b-8e6605faee83" />
+<br><img width="500" alt="image" src="https://github.com/user-attachments/assets/e52c8141-7d37-42a4-9562-c3900e047c3c" />
+<br><img width="500" alt="image" src="https://github.com/user-attachments/assets/43403340-c6f7-45d0-bce5-7db47405ad05" />
 
 
 # 4. Video
