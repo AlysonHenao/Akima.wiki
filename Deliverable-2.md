@@ -4,7 +4,7 @@
 Enlace: [Diagrama de despliegue - Akima.drawio](blob:https://app.diagrams.net/5efd9aee-5af2-43db-968b-357406b19ece)
 
 ## 1.2. Component Diagram
-<img width="1675" height="607" alt="image" src="https://github.com/user-attachments/assets/63825dc4-27d0-42f2-b736-4777baa3791c" />
+< alt="image" src="https://github.com/user-attachments/assets/63825dc4-27d0-42f2-b736-4777baa3791c" />
 
 [Link Miro](https://miro.com/welcomeonboard/U3J3aUQxRUNDbGJiMm4rSnlYcnk1ZVJ2ZlFvSWxrZDRlcG1UMm5sWi93VVlnakFXcEx1LzFoVm9KUmFaVlFxUE1WQWFEQ3JJZWNNL2FLVEFZcTlNU1FLMHlxd2ZLYXNITHMweXhoR2pUWklZYUdsWXg1c2diVEh6amM2QXpPRlFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=803804956915)
 
