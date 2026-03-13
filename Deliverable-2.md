@@ -3,6 +3,7 @@
 ## 1.2. Component Diagram
 
 <img width="1814" height="724" alt="image" src="https://github.com/user-attachments/assets/d7c88fdc-fbdc-4ced-b868-1ca3225f245f" />
+
 [Link en miro](https://miro.com/app/board/uXjVGzaJxhE=/)
 
 
