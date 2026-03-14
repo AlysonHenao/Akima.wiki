@@ -1,7 +1,8 @@
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
 <img width="991" height="395" alt="Diagrama de despliegue - Akima drawio (1)" src="https://github.com/user-attachments/assets/278021ba-620d-4813-b707-fa8aac69e1f6" />
-Enlace: [Diagrama de despliegue - Akima.drawio](blob:https://app.diagrams.net/5efd9aee-5af2-43db-968b-357406b19ece)
+
+[Link Draw.io](https://app.diagrams.net/5efd9aee-5af2-43db-968b-357406b19ece)
 
 ## 1.2. Component Diagram
 <img alt="image" src="https://github.com/user-attachments/assets/63825dc4-27d0-42f2-b736-4777baa3791c" />
