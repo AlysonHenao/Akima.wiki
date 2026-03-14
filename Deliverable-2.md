@@ -64,3 +64,4 @@ documents the manufacturing process for each item.
 
 
 # 4. Video
+https://youtu.be/X_S-iBmO2LI?si=1TNVBEhHfHaZHHQm
