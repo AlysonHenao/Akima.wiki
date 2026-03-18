@@ -70,4 +70,4 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | I started my assignments for deliverable 2. | I didn't have any problems | I will finish my tasks for deliverable 2 and continue coding.
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
-| Samuel Moncada | 
+| Samuel Moncada | I began developing my requirements and doing my tasks for deliverable 2. | I didn't have any problems | I'm going to continue making my requirements and organizing the code
