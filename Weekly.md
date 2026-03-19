@@ -71,3 +71,15 @@ As a result, the product vision was established and the prioritized requirements
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
 | Samuel Moncada | I began developing my requirements and doing my tasks for deliverable 2. | I didn't have any problems | I'm going to continue making my requirements and organizing the code
+
+
+---
+
+# Weekly 8 (14 - 03 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona |
+| Jose Sanchez | 
+| Juan Jose Osorio | Did the component diagram , meet with the project managers.|I didn't have any problems| I will finish my requiremnts for sprint 2 and organice the code.
+| Samuel Moncada | 
