@@ -68,6 +68,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I started my assignments for deliverable 2. | I didn't have any problems | I will finish my tasks for deliverable 2 and continue coding.
+| Emily Cardona |
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
 | Samuel Moncada | I began developing my requirements and doing my tasks for deliverable 2. | I didn't have any problems | I'm going to continue making my requirements and organizing the code
@@ -78,8 +79,19 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 8 (14 - 03 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I finished the data model and mockups for Deliverable 2 | I didn't have any problems | I'll finish my sprint 2 RFs |
 | Emily Cardona |
 | Jose Sanchez | 
 | Juan Jose Osorio | Did the component diagram , meet with the project managers.|I didn't have any problems| I will finish my requiremnts for sprint 2 and organice the code.
+| Samuel Moncada | 
+
+---
+
+# Weekly 9 (21 - 03 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | I finished my assigned RFs and met with the managers | I didn't have any problems | Address areas for improvement from Sprint 2 |
+| Emily Cardona |
+| Jose Sanchez | 
+| Juan Jose Osorio | 
 | Samuel Moncada | 
