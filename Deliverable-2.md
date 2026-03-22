@@ -65,3 +65,13 @@ documents the manufacturing process for each item.
 
 # 4. Video
 https://youtu.be/X_S-iBmO2LI?si=1TNVBEhHfHaZHHQm
+
+# 5. Feedback
+
+**1. Defining the Problem in the Pitch:** Avoid framing the problem as the absence of the proposed solution. The problem should be described objectively, focusing on the current situation and its impacts, without anticipating the solution.
+
+**2. Numerical Value Format:** Unnecessary decimal places in monetary or numerical values (e.g., .00 or ,00) should be removed, leaving only whole numbers to maintain consistency and clarity in the presentation.
+
+**3. Data Processing Policy:** A data processing policy must be defined and documented that specifies how user information is collected, stored, used, and protected, in accordance with best practices and current regulations.
+
+**4. Component Diagram Correction:** The component diagram must be adjusted to comply with standard UML notation, specifically regarding the correct representation of components.
