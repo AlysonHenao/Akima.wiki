@@ -68,7 +68,7 @@ As a result, the product vision was established and the prioritized requirements
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I started my assignments for deliverable 2. | I didn't have any problems | I will finish my tasks for deliverable 2 and continue coding.
-| Emily Cardona |
+| Emily Cardona |Create the deployment diagram based on the class examples and the work already done by my classmates, assigning it to Delivery 2 | I didn't have any problems | I will continue working on Assignment 2 and make progress on my assigned tasks   
 | Jose Sanchez | 
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
 | Samuel Moncada | I began developing my requirements and doing my tasks for deliverable 2. | I didn't have any problems | I'm going to continue making my requirements and organizing the code
