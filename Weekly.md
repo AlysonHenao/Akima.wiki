@@ -94,4 +94,4 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | be ready for the presentation with the pitch and the material to present | I didn't have any problems | collect and prepare the corrections provided 
 | Jose Sanchez | 
 | Juan Jose Osorio | 
-| Samuel Moncada | 
+| Samuel Moncada | I finished my assigned RFs | I didn't have any problems | Start correcting the errors that were pointed out to us
