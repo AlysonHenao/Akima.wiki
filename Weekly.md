@@ -83,7 +83,7 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | Complete the deployment diagram and work on the requirements for Sprint 2 |I didn't have any problems|Finish my requirements for the exhibition 
 | Jose Sanchez | 
 | Juan Jose Osorio | Did the component diagram , meet with the project managers.|I didn't have any problems| I will finish my requiremnts for sprint 2 and organice the code.
-| Samuel Moncada | 
+| Samuel Moncada | I made the correction in the code from Spanish to English | I didn't have any problems | I will finish my requirements for sprint 2
 
 ---
 
