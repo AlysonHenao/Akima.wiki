@@ -69,7 +69,7 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I started my assignments for deliverable 2. | I didn't have any problems | I will finish my tasks for deliverable 2 and continue coding.
 | Emily Cardona |Create the deployment diagram based on the class examples and the work already done by my classmates, assigning it to Delivery 2 | I didn't have any problems | I will continue working on Assignment 2 and make progress on my assigned tasks   
-| Jose Sanchez | 
+| Jose Sanchez | I drew the diagrams in class with my classmates and reviewed the new requirements that were assigned to | I didn't have any problems | begin developing the requirements that were assigned to me
 | Juan Jose Osorio |Work on the diagrams with the team, and started my requirements |I didn't have any problems| I will continue my requirements and organice the components diagram to match the code.
 | Samuel Moncada | I began developing my requirements and doing my tasks for deliverable 2. | I didn't have any problems | I'm going to continue making my requirements and organizing the code
 
@@ -81,7 +81,7 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I finished the data model and mockups for Deliverable 2 | I didn't have any problems | I'll finish my sprint 2 RFs |
 | Emily Cardona | Complete the deployment diagram and work on the requirements for Sprint 2 |I didn't have any problems|Finish my requirements for the exhibition 
-| Jose Sanchez | 
+| Jose Sanchez | I finished developing the requirements that were assigned to me | I didn't have any problems | present everything we did to the teacher 
 | Juan Jose Osorio | Did the component diagram , meet with the project managers.|I didn't have any problems| I will finish my requiremnts for sprint 2 and organice the code.
 | Samuel Moncada | I made the correction in the code from Spanish to English | I didn't have any problems | I will finish my requirements for sprint 2
 
@@ -92,6 +92,6 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I finished my assigned RFs and met with the managers | I didn't have any problems | Address areas for improvement from Sprint 2 |
 | Emily Cardona | be ready for the presentation with the pitch and the material to present | I didn't have any problems | collect and prepare the corrections provided 
-| Jose Sanchez | 
+| Jose Sanchez | We presented everything we had done to the teacher and made the corrections | I didn't have any problems | start preparing for the next sprint
 | Juan Jose Osorio | 
 | Samuel Moncada | I finished my assigned RFs | I didn't have any problems | Start correcting the errors that were pointed out to us
