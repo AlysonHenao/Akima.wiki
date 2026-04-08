@@ -93,5 +93,28 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | I finished my assigned RFs and met with the managers | I didn't have any problems | Address areas for improvement from Sprint 2 |
 | Emily Cardona | be ready for the presentation with the pitch and the material to present | I didn't have any problems | collect and prepare the corrections provided 
 | Jose Sanchez | We presented everything we had done to the teacher and made the corrections | I didn't have any problems | start preparing for the next sprint
-| Juan Jose Osorio | 
+| Juan Jose Osorio | Finished my RF | Didn't have any problems | Talk with the team and prepare for next sprint
 | Samuel Moncada | I finished my assigned RFs | I didn't have any problems | Start correcting the errors that were pointed out to us
+
+---
+
+# Weekly 10 (28 - 03 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona | 
+| Jose Sanchez | 
+| Juan Jose Osorio | 
+| Samuel Moncada | 
+
+
+---
+
+# Weekly 11 (04 - 04 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona | 
+| Jose Sanchez | 
+| Juan Jose Osorio | 
+| Samuel Moncada |
