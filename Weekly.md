@@ -96,25 +96,25 @@ As a result, the product vision was established and the prioritized requirements
 | Juan Jose Osorio | Finished my RF | Didn't have any problems | Talk with the team and prepare for next sprint
 | Samuel Moncada | I finished my assigned RFs | I didn't have any problems | Start correcting the errors that were pointed out to us
 
+
 ---
 
-# Weekly 10 (28 - 03 - 2026)
+# Weekly 10 (04 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | 
 | Emily Cardona | 
 | Jose Sanchez | 
-| Juan Jose Osorio | 
-| Samuel Moncada | 
-
+| Juan Jose Osorio | N/A | Didnt have any | Start developing the 3rd sprint
+| Samuel Moncada |
 
 ---
 
-# Weekly 11 (04 - 04 - 2026)
+# Weekly 10 (11 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | 
 | Emily Cardona | 
 | Jose Sanchez | 
-| Juan Jose Osorio | 
+| Juan Jose Osorio | Talk with the team about the corrections made by the teacher | Didnt have any | Fix the readme and continue developing
 | Samuel Moncada |
