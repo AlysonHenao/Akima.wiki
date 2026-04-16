@@ -17,6 +17,7 @@
 <img width="259" height="255" alt="image" src="https://github.com/user-attachments/assets/15d801cf-9e5e-4fed-8df4-a47e7daebea3" />
 
 ## Slogan
+> _Lo artesanal puede ser joven_
 
 
 ## Color palette
