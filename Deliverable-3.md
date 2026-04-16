@@ -14,9 +14,27 @@
 
 # 2. Corporate Image
 ## Logo
+<img width="259" height="255" alt="image" src="https://github.com/user-attachments/assets/15d801cf-9e5e-4fed-8df4-a47e7daebea3" />
+
 ## Slogan
+
+
 ## Color palette
+<img  width="700" alt="AdobeColor-Akima" src="https://github.com/user-attachments/assets/4f0436b5-b84b-4727-8d74-74252c2b900a" />
+
 ## Interfaces
+<img alt="image" src="https://github.com/user-attachments/assets/da78f927-06f7-4fda-a918-4128e3d8ee53" />
+
+***
+
+<img alt="image" src="https://github.com/user-attachments/assets/b7db5af9-72f4-4ba0-a035-cead56f10483" />
+
+***
+
+<img alt="image" src="https://github.com/user-attachments/assets/1cb8378d-0fd2-493b-a707-a72ddf0c4ab5" />
+
+
+
 
 # 3. Video
 
