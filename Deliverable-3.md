@@ -43,6 +43,8 @@ This diagram was corrected when converted to UML notation
 
 # 3. Video
 
+[Link Video](https://youtu.be/EmP5FYmDKRs?si=-iBYM7fwijQ2U6Fz)
+
 # 4. Retrospective
 | **Question** | **Answer** |
 |--------------|------------|
