@@ -6,6 +6,10 @@
 [Link Draw.io](https://app.diagrams.net/5efd9aee-5af2-43db-968b-357406b19ece)
 
 ## 1.2. Component Diagram
+<img alt="image" src="https://github.com/user-attachments/assets/ca0b5181-8e80-45d4-898d-44123dbab15e" />
+
+This diagram was corrected when converted to UML notation
+[Link Miro](https://miro.com/app/board/uXjVGzaJxhE=/?share_link_id=230921754026)
 
 ## 1.3. Data Model
 <img alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/299e7463-9ae7-40a9-8be4-d8f58ab97b95" />
