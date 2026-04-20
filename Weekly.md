@@ -110,11 +110,22 @@ As a result, the product vision was established and the prioritized requirements
 
 ---
 
-# Weekly 10 (11 - 04 - 2026)
+# Weekly 11 (11 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | 
 | Emily Cardona | 
 | Jose Sanchez | 
 | Juan Jose Osorio | Talk with the team about the corrections made by the teacher | Didnt have any | Fix the readme and continue developing
+| Samuel Moncada |
+
+---
+
+# Weekly 12 (18 - 04 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona | 
+| Jose Sanchez | 
+| Juan Jose Osorio |
 | Samuel Moncada |
