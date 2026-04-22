@@ -102,7 +102,7 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 10 (04 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I started working on Sprint 3 development tasks and improvements based on Sprint 2 feedback | I didn't have any problems | Continue development and start integration of the new features |
 | Emily Cardona | 
 | Jose Sanchez | 
 | Juan Jose Osorio | N/A | Didnt have any | Start developing the 3rd sprint
@@ -113,7 +113,7 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 11 (11 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I continued development and worked on integrating different modules of the system | I didn't have any problems | Finish integration and begin testing the implemented features |
 | Emily Cardona | 
 | Jose Sanchez | 
 | Juan Jose Osorio | Talk with the team about the corrections made by the teacher | Didnt have any | Fix the readme and continue developing
@@ -124,7 +124,7 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 12 (18 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I completed testing and fixed some issues found during the process | I didn't have any problems | Prepare final adjustments and get ready for sprint review and retrospective |
 | Emily Cardona | 
 | Jose Sanchez | 
 | Juan Jose Osorio |
