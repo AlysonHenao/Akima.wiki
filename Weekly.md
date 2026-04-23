@@ -104,7 +104,7 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I started working on Sprint 3 development tasks and improvements based on Sprint 2 feedback | I didn't have any problems | Continue development and start integration of the new features |
 | Emily Cardona | 
-| Jose Sanchez | 
+| Jose Sanchez | N/A | I didn't have any problems | work on the deliverables prior to the Sprint 3 presentation
 | Juan Jose Osorio | N/A | Didnt have any | Start developing the 3rd sprint
 | Samuel Moncada |
 
@@ -115,7 +115,7 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I continued development and worked on integrating different modules of the system | I didn't have any problems | Finish integration and begin testing the implemented features |
 | Emily Cardona | 
-| Jose Sanchez | 
+| Jose Sanchez | Record the videos about the requirements that were assigned to me | I didn't have any problems | work on the requirements for the Sprint 3 release
 | Juan Jose Osorio | Talk with the team about the corrections made by the teacher | Didnt have any | Fix the readme and continue developing
 | Samuel Moncada |
 
@@ -126,6 +126,6 @@ As a result, the product vision was established and the prioritized requirements
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | I completed testing and fixed some issues found during the process | I didn't have any problems | Prepare final adjustments and get ready for sprint review and retrospective |
 | Emily Cardona | 
-| Jose Sanchez | 
+| Jose Sanchez | I completed the tasks assigned to me | I didn't have any problems | Let's do the Sprint 3 review and get ready for Sprint 4
 | Juan Jose Osorio |
 | Samuel Moncada |
