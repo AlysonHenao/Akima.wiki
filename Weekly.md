@@ -106,7 +106,7 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | N/A | I didn't have any problems |  review the RFs assigned to me and how they should be implemented
 | Jose Sanchez | N/A | I didn't have any problems | work on the deliverables prior to the Sprint 3 presentation
 | Juan Jose Osorio | N/A | Didnt have any | Start developing the 3rd sprint
-| Samuel Moncada |
+| Samuel Moncada | N/A | i dint't have any problems | Start developing the 3rd sprint 
 
 ---
 
@@ -117,7 +117,7 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | I reviewed the assigned tasks. I also supported the team by organizing information for the project.|Didnt have any  |fix minor formatting errors in the product, such as the price unit
 | Jose Sanchez | Record the videos about the requirements that were assigned to me | I didn't have any problems | work on the requirements for the Sprint 3 release
 | Juan Jose Osorio | Talk with the team about the corrections made by the teacher | Didnt have any | Fix the readme and continue developing
-| Samuel Moncada |
+| Samuel Moncada | I review my assigned tasks  and talk with the team about the corrections | I didn't have any problems | Continue developing my assigned tasks
 
 ---
 
@@ -128,4 +128,4 @@ As a result, the product vision was established and the prioritized requirements
 | Emily Cardona | develop my proposed requirements for the deliverable and carefully review the pitch for the presentation | I didn't have any problems |Waiting for feedback on Sprint 3
 | Jose Sanchez | I completed the tasks assigned to me | I didn't have any problems | Let's do the Sprint 3 review and get ready for Sprint 4
 | Juan Jose Osorio |
-| Samuel Moncada |
+| Samuel Moncada | I completed the assigned tasks, fix issues | I didn't have any problems | Prepare the sprint review 
