@@ -132,11 +132,11 @@ As a result, the product vision was established and the prioritized requirements
 
 ---
 
-# Weekly 12 (25 - 04 - 2026)
+# Weekly 13 (25 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
 | Alyson Henao | 
 | Emily Cardona | 
 | Jose Sanchez |
-| Juan Jose Osorio |Did the review of the sprint |  I didn't have any problems| Prepare sprint 4
+| Juan Jose Osorio |Did the review of the sprint |  I didn't have any problems | Prepare sprint 4
 | Samuel Moncada | 
