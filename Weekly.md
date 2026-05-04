@@ -127,5 +127,16 @@ As a result, the product vision was established and the prioritized requirements
 | Alyson Henao | I completed testing and fixed some issues found during the process | I didn't have any problems | Prepare final adjustments and get ready for sprint review and retrospective |
 | Emily Cardona | develop my proposed requirements for the deliverable and carefully review the pitch for the presentation | I didn't have any problems |Waiting for feedback on Sprint 3
 | Jose Sanchez | I completed the tasks assigned to me | I didn't have any problems | Let's do the Sprint 3 review and get ready for Sprint 4
-| Juan Jose Osorio |
+| Juan Jose Osorio |COmpleted rf | I didn't have any problems |Prepare sprint review
 | Samuel Moncada | I completed the assigned tasks, fix issues | I didn't have any problems | Prepare the sprint review 
+
+---
+
+# Weekly 12 (25 - 04 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | 
+| Emily Cardona | 
+| Jose Sanchez |
+| Juan Jose Osorio |Did the review of the sprint |  I didn't have any problems| Prepare sprint 4
+| Samuel Moncada | 
