@@ -34,8 +34,8 @@
 | RF-31 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO view THE employee information within 5 seconds. | Yes | 3 |
 | RF-32 | THE Akima system COULD PROVIDE the administrator WITH THE ABILITY TO manually record financial transactions within 3 seconds. | Yes | 4 |
 | RF-33 | THE Akima system COULD PROVIDE the administrator WITH THE ABILITY TO edit financial transactions manually within 3 seconds. | Yes | 4 |
-| RF-34 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO add THE manufacturing process related to a product within 5 seconds. | No |  |
-| RF-35 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO edit THE manufacturing process related to a product within 5 seconds. | No |  |
+| RF-34 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO add THE manufacturing process related to a product within 5 seconds. | No  (Another RF addressed it) |  |
+| RF-35 | THE Akima system SHOULD PROVIDE the administrator WITH THE ABILITY TO edit THE manufacturing process related to a product within 5 seconds. | No (Another RF addressed it) |  |
 | RF-36 | THE Akima system SHALL PROVIDE the administrator and the employee WITH THE ABILITY TO modify THE status of an order manually within 3 seconds. | Yes | 1 |
 
 
