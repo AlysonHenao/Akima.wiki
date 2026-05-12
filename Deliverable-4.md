@@ -45,6 +45,10 @@
 ## 2.2. Implementation View
 
 ## 2.3. Data Model
+<img width="6038" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/6c90251e-8bdf-43b4-bdee-d24e29cf5886" /><br/>
+[Link Lucidchart](https://lucid.app/lucidchart/0feade96-84c5-465e-93a3-e8e4e2fe4ca4/edit?viewport_loc=-5249%2C764%2C5500%2C1875%2C0_0&invitationId=inv_ffe05e01-e284-4f6c-a984-fc1ad6eefc98)
+
+
 
 # 3. Usability analysis
 | **Comment / Observation** | **Possible improvement action** | **Improvement implementation (Yes / No)** |
