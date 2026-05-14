@@ -135,8 +135,30 @@ As a result, the product vision was established and the prioritized requirements
 # Weekly 13 (25 - 04 - 2026)
 | **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
 |------------|---------------------------------|-------------------------|---------------------------|
-| Alyson Henao | 
+| Alyson Henao | I participated in sprint planning and started working on the design tasks for Sprint 4 | I didn't have any problems | Finish the design phase and continue development of the new features |
 | Emily Cardona | 
 | Jose Sanchez |
 | Juan Jose Osorio |Did the review of the sprint |  I didn't have any problems | Prepare sprint 4
+| Samuel Moncada | 
+
+---
+
+# Weekly 14 (02 - 05 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | I completed part of the Sprint 4 development and reviewed the implemented features | I didn't have any problems | Continue development and begin testing the current functionalities |
+| Emily Cardona | 
+| Jose Sanchez |
+| Juan Jose Osorio |
+| Samuel Moncada | 
+
+---
+
+# Weekly 15 (09 - 05 - 2026)
+| **Member** | **1. Work completed last week** | **2. Issues/blockers?** | **3. Plan for this week** |
+|------------|---------------------------------|-------------------------|---------------------------|
+| Alyson Henao | I worked on testing and integrating the modules for Sprint 4 and consulted with external users on usability issues | I didn't have any problems | Complete Sprint 4 by making the final adjustments and performing final checks on my teammates' features
+| Emily Cardona | 
+| Jose Sanchez |
+| Juan Jose Osorio |
 | Samuel Moncada | 
