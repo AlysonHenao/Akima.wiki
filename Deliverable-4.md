@@ -53,6 +53,8 @@
 # 3. Usability analysis
 | **Comment / Observation** | **Possible improvement action** | **Improvement implementation (Yes / No)** |
 |----|----|----|
+| Very well optimized and easy to navigate through the checkout process. As an administrator, I appreciate the well-organized layout of the tools. Excellent design that’s both visually appealing and free of information overload. |  |  |
+| Overall, it works well and is functional as an MVP, but it involves a lot of manual processes, which makes it difficult to use when there are thousands of users, orders, or records. | Keep the option for manual processes, but include automations by default, such as automatically assigning orders to employees based on their inventory, or recording financial transactions through invoices | No |
 
 # 4. Video
 
