@@ -41,6 +41,7 @@
 
 # 2. System design
 ## 2.1. Deployment View
+<img width="1261" height="490" alt="image" src="https://github.com/user-attachments/assets/3fa9ada1-0cc3-4443-bc12-fb80e3a0e5bd" />
 
 ## 2.2. Implementation View
 
