@@ -58,6 +58,8 @@
 
 # 4. Video
 
+[Link Video](https://youtu.be/pQcvS7_zR5Y?si=ldpqz0JQDivaT2xi)
+
 # 5. Retrospective
 | **Question** | **Answer** |
 |--------------|------------|
